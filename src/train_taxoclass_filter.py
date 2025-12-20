@@ -184,7 +184,7 @@ def main():
     # paths
     class_txt = args.class_txt
     hierarchy_path = args.hierarchy_path
-    bert_emb_path = args.bert_emb_dict
+    bert_emb_path = args.bert_emb_path
     core_jsonl_path = args.core_jsonl_path
 
     if rank == 0:
