@@ -95,7 +95,7 @@ def load_models(device):
     match_net = MatchingNetwork()
 
     # 체크포인트 로드
-    doc_encoder.load_state_dict(torch.load(DOC_CKPT, map_location=device))
+    doc_encoder.load_state_dict(torch.load(DOC_CKPT, map_location=device), strict=False)
     class_encoder.load_state_dict(torch.load(CLASS_CKPT, map_location=device))
     match_net.load_state_dict(torch.load(MATCH_CKPT, map_location=device))
 
