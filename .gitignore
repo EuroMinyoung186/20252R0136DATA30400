@@ -1,0 +1,6 @@
+*.json
+*.jsonl
+*.pt
+
+Amazon_products/*
+!Amazon_products/
