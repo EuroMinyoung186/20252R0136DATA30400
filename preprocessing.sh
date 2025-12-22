@@ -13,24 +13,24 @@ export GATE_PATH=./data_preprocessing/data/class_gate_conf_top5_q70.json
 export SAVE_PATH=./data_preprocessing/data/class_bert_embeddings_no_keywords.pt
 export N_PROCESS=7
 
-#python ./data_preprocessing/bm25.py \
-#  --keyword_path $KEYWORD_PATH \
-#  --class_path $CLASS_PATH \
-#  --train_document_path $TRAIN_DOCUMENT_PATH \
-#  --train_output_path $TRAIN_OUTPUT_PATH \
-#  --n_process $N_PROCESS
+python ./data_preprocessing/bm25.py \
+  --keyword_path $KEYWORD_PATH \
+  --class_path $CLASS_PATH \
+  --train_document_path $TRAIN_DOCUMENT_PATH \
+  --train_output_path $TRAIN_OUTPUT_PATH \
+  --n_process $N_PROCESS
 
-#python ./data_preprocessing/combined.py \
-#  --corpus_txt_path $TRAIN_DOCUMENT_PATH \
-#  --class_path $CLASS_PATH \
-#  --tfidf_score_path $TRAIN_OUTPUT_PATH \
-#  --out_dir $OUTDIR \
-#  --n_process $N_PROCESS
+python ./data_preprocessing/combined.py \
+  --corpus_txt_path $TRAIN_DOCUMENT_PATH \
+  --class_path $CLASS_PATH \
+  --tfidf_score_path $TRAIN_OUTPUT_PATH \
+  --out_dir $OUTDIR \
+  --n_process $N_PROCESS
 
-#python ./data_preprocessing/merge.py \
-#  --out_dir $OUTDIR \
-#  --final_path $FINAL_PATH \
-#  --n_process $N_PROCESS
+python ./data_preprocessing/merge.py \
+  --out_dir $OUTDIR \
+  --final_path $FINAL_PATH \
+  --n_process $N_PROCESS
 
 python ./data_preprocessing/confidence_filter.py \
   --input_path $CONCAT_FINAL_PATH \
